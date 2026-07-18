@@ -1,0 +1,25 @@
+movie-rating-prediction/
+|-- notebook/
+|   `-- Movie_Rating_Prediction_IMDb_India.ipynb
+|-- model/
+|   |-- best_movie_rating_model.joblib
+|   `-- model_metadata.json
+|-- outputs/
+|   |-- model_comparison_metrics.csv
+|   |-- best_model_test_predictions.csv
+|   |-- feature_importance_extra_trees.csv
+|   |-- predicted_ratings_for_unrated_movies.csv
+|   |-- cleaned_imdb_india_movies.csv
+|   |-- modeling_dataset_rated_movies.csv
+|   |-- data_quality_report.csv
+|   |-- primary_genre_summary.csv
+|   `-- project_summary.txt
+|-- graphs/
+|   `-- PNG visualizations
+|-- src/
+|   |-- __init__.py
+|   `-- predict.py
+|-- README.md
+|-- requirements.txt
+|-- .gitignore
+`-- PROJECT_STRUCTURE.txt

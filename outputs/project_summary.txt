@@ -1,0 +1,40 @@
+MOVIE RATING PREDICTION WITH PYTHON
+===================================
+
+Dataset
+-------
+IMDb Movies India
+Source file: IMDb Movies India.csv
+Raw rows: 15,509
+Cleaned rows: 15,503
+Rated rows used for modeling: 7,919
+
+Objective
+---------
+Predict IMDb movie ratings from year, duration, vote count, genre,
+director, and three lead actors using regression techniques.
+
+Models Compared
+---------------
+- Extra Trees
+- Gradient Boosting
+- Random Forest
+- Ridge Regression
+- Mean Baseline
+
+Best Model
+----------
+Extra Trees
+
+Test Metrics
+------------
+MAE : 0.8176
+RMSE: 1.0793
+R2  : 0.3734
+
+Important Notes
+---------------
+- Ratings are subjective, so perfect prediction is not expected.
+- Movie title was excluded because it is mostly a high-cardinality identifier.
+- Unknown directors and actors are handled safely during prediction.
+- All preprocessing is stored inside the saved scikit-learn pipeline.

@@ -1,0 +1,14 @@
+,dtype,missing_count,missing_percent,unique_values
+Duration,Int64,8264,53.31,182
+Rating,float64,7584,48.92,84
+Votes,Int64,7583,48.91,2033
+LogVotes,Float64,7583,48.91,2033
+Year,Int64,527,3.4,102
+Name,string,1,0.01,13837
+Genre,object,0,0.0,486
+Actor 1,object,0,0.0,4719
+Director,object,0,0.0,5939
+Actor 2,object,0,0.0,4892
+Actor 3,object,0,0.0,4821
+PrimaryGenre,object,0,0.0,22
+GenreCount,int64,0,0.0,4

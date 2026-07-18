@@ -1,0 +1,33 @@
+{
+  "project": "Movie Rating Prediction with Python",
+  "dataset_file": "/kaggle/input/datasets/adrianmcmahon/imdb-india-movies/IMDb Movies India.csv",
+  "encoding_used": "latin-1",
+  "best_model": "Extra Trees",
+  "test_size": 0.2,
+  "random_state": 42,
+  "training_rows": 6335,
+  "testing_rows": 1584,
+  "features": [
+    "Year",
+    "Duration",
+    "Votes",
+    "LogVotes",
+    "GenreCount",
+    "Genre",
+    "PrimaryGenre",
+    "Director",
+    "Actor 1",
+    "Actor 2",
+    "Actor 3"
+  ],
+  "target": "Rating",
+  "test_metrics": {
+    "MAE": 0.8176203074028596,
+    "RMSE": 1.0793055569339516,
+    "R2": 0.37342143990656496
+  },
+  "rating_output_range": [
+    1.0,
+    10.0
+  ]
+}
